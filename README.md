@@ -6,3 +6,4 @@ https://app.powerbi.com/view?r=eyJrIjoiOTkwY2JhYTktNWVmNy00NDcwLTg3ZWQtOTI3YWIwM
 <img width="1280" height="727" alt="image" src="https://github.com/user-attachments/assets/ba87c289-4499-45bb-bd60-1fe114da9519" />
 <img width="268" height="139" alt="image" src="https://github.com/user-attachments/assets/05e57766-3fed-43e7-9dd4-f17fc5db05c6" />
 <img width="198" height="104" alt="image" src="https://github.com/user-attachments/assets/08cef71e-09dd-4dcf-a60e-2759ec5e04bc" />
+<img width="805" height="581" alt="image" src="https://github.com/user-attachments/assets/c9cf0ae2-7041-4f04-93dd-33ed6a9afea7" />
